@@ -45,9 +45,9 @@ footer{padding:16px 28px;color:var(--mut);font-size:11px;border-top:1px solid va
  <div class="card"><h3>Where blog clicks come from (live, 90 days)</h3><canvas id="c3" height="230"></canvas></div>
  <div class="card"><h3>Planned posts by product family</h3><canvas id="c4" height="230"></canvas></div></div>
  <div class="card"><h3>What the numbers say</h3><ul style="margin:0;padding-left:18px;line-height:1.6">
- <li><b>Two posts carry the blog.</b> Ajax Ready (80 clicks, 5,094 impressions) and Sentinel Go (54 / 2,610) account for 72% of blog clicks in the last 90 days. Everything else combined is 52 clicks — but that long tail is growing (was 25 in the June–Sep window).</li>
- <li><b>28 of 44 live posts have zero clicks</b> in 90 days. Most are opinion or company-news pieces with no search intent — fine as brand content, but they will not grow traffic.</li>
- <li><b>Refreshes still beat new posts:</b> Security Smoke vs Fog (1,121 impressions, position 13.3) and Retail Theft Prevention (728 impressions, position 24.3) have demand but rank off page 1. The Martyn's Law cluster now has two live posts ranking pos 8–11 on low impressions — the 'Active Delay' update draft should consolidate them.</li>
+ <li><b>Two posts carry the blog.</b> Ajax Ready (86 clicks, 5,842 impressions) and Sentinel Go (54 / 2,801) account for 71% of blog clicks in the last 90 days. The rest combined is 56 clicks — the long tail keeps inching up (25 → 52 → 56 across the last three windows).</li>
+ <li><b>25 of 45 live posts have zero clicks</b> in 90 days. Most are opinion or company-news pieces with no search intent — fine as brand content, but they will not grow traffic.</li>
+ <li><b>Refreshes still beat new posts:</b> Security Smoke vs Fog has 1,317 impressions but slipped to position 16.9, and Retail Theft Prevention (728 impressions) slid to 31.5 — both losing ground, not gaining. Ajax Ready also drifted from 15.8 to 18.5. The ten drafted posts and these refreshes are the counterweight to a rising-impressions / flat-clicks quarter.</li>
  <li><b>The 40 planned posts are problem-first:</b> 25 are Missing-gap topics no competitor owns, 33 go through Content Lab trials, 7 publish direct. Combined UK demand ~24,900 searches/month.</li>
  <li><b>Industry coverage flips:</b> live content is 60% cross-industry/opinion; planned content adds Warehouse, Jewellers, Pharmacy, Banking/ATM, Education, Rural, Trade and Automotive verticals Density and PROTECT are moving into.</li></ul></div>
 </section>
@@ -66,7 +66,7 @@ footer{padding:16px 28px;color:var(--mut);font-size:11px;border-top:1px solid va
  <div class="card"><h3>What the AI data says</h3><ul style="margin:0;padding-left:18px;line-height:1.6" id="aisay"></ul></div></div>
 </section>
 </main>
-<footer>Sources: smoke-screen.com blog and topic archives (scraped 4 Sep 2026, re-scraped 26 Nov 2026 — six posts published Sep–Nov added, GSC metrics pending next sync); Google Search Console smoke-screen.com property, 25 Aug–23 Nov 2026 via API (clicks, impressions, position; AIO column: GSC Generative-AI-features report read from the GSC UI 26 Nov 2026, 25 Aug–24 Nov window — not exposed by the API); Ubersuggest UK locId 2826 (volume, KD, CPC); GSC 12-month API pull 24 Nov 2025–23 Nov 2026; Bing Webmaster Tools AI Performance read from the BWT UI 27 Nov 2026, 27 Aug–25 Nov window. 'legacy' dates = pre-relaunch posts where the archive does not expose a publish date. Gap types: Missing = no Smoke Screen page in top 100 while competitors rank; Weak = Smoke Screen 21–100; Striking distance = 4–20; Defend = 1–3. Point-in-time analysis. Prepared by Ved.</footer>
+<footer>Sources: smoke-screen.com blog and topic archives (scraped 4 Sep 2026, re-scraped 11 Dec 2026); Google Search Console smoke-screen.com property, 9 Sep–8 Dec 2026 via API (clicks, impressions, position; AIO column: GSC Generative-AI-features report read from the GSC UI 26 Nov 2026, 25 Aug–24 Nov window — not exposed by the API); Ubersuggest UK locId 2826 (volume, KD, CPC); GSC 12-month API pull 9 Dec 2025–8 Dec 2026; Bing Webmaster Tools AI Performance read from the BWT UI 27 Nov 2026, 27 Aug–25 Nov window. 'legacy' dates = pre-relaunch posts where the archive does not expose a publish date. Gap types: Missing = no Smoke Screen page in top 100 while competitors rank; Weak = Smoke Screen 21–100; Striking distance = 4–20; Defend = 1–3. Point-in-time analysis. Prepared by Ved.</footer>
 <script>
 async function boot(){
  let D;
@@ -120,17 +120,17 @@ $('#qk').oninput=drawKw;drawKw();
 
 // 12-month & AI tab
 if(D.meta&&D.meta.gsc12){const G=D.meta.gsc12,A=D.meta.ai||{};
-$('#kpai').innerHTML=[[G.clicks.toLocaleString(),'clicks · 12 months (site)'],[G.impressions.toLocaleString(),'impressions · 12 months'],[G.ctr+'%','12-month CTR'],[(A.gsc_ai?A.gsc_ai.impressions.toLocaleString():'–'),'Google AI-feature impressions (90 days)'],[(A.bing_ai?A.bing_ai.total_citations:'–'),'Bing AI / Copilot citations (91 days)'],['+475%','clicks Oct 26 vs Dec 25']].map(([a,b])=>`<div class="kpi"><b>${a}</b><span>${b}</span></div>`).join('');
+$('#kpai').innerHTML=[[G.clicks.toLocaleString(),'clicks · 12 months (site)'],[G.impressions.toLocaleString(),'impressions · 12 months'],[G.ctr+'%','12-month CTR'],[(A.gsc_ai?A.gsc_ai.impressions.toLocaleString():'–'),'Google AI-feature impressions (90 days)'],[(A.bing_ai?A.bing_ai.total_citations:'–'),'Bing AI / Copilot citations (91 days)'],['+585%','impressions Nov 26 vs Jan 26']].map(([a,b])=>`<div class="kpi"><b>${a}</b><span>${b}</span></div>`).join('');
 new Chart($('#c7'),{data:{labels:G.monthly.map(x=>x.m),datasets:[{type:'bar',label:'Impressions',data:G.monthly.map(x=>x.impressions),backgroundColor:GR,yAxisID:'y'},{type:'line',label:'Clicks',data:G.monthly.map(x=>x.clicks),borderColor:OR,backgroundColor:OR,yAxisID:'y1',tension:.3}]},options:{plugins:{legend:{position:'bottom'}},scales:{y:{position:'left'},y1:{position:'right',grid:{display:false}}}}});
 table($('#tq12'),[{h:'Query',k:'q',f:r=>`<b>${r.q}</b>`},{h:'Clicks',k:'clicks'},{h:'Impr.',k:'impressions',f:r=>r.impressions.toLocaleString()},{h:'Pos.',k:'pos'}],G.top_queries,'clicks');
 table($('#tc12'),[{h:'Country',k:'c'},{h:'Clicks',k:'clicks'},{h:'Impr.',k:'impressions',f:r=>r.impressions.toLocaleString()}],G.countries,'clicks');
 if(A.gsc_ai)table($('#taip'),[{h:'Page',k:'p'},{h:'AI-feature impressions',k:'impressions',f:r=>r.impressions.toLocaleString()}],A.gsc_ai.top_pages,'impressions');
 if(A.bing_ai)table($('#tbing'),[{h:'Page',k:'p'},{h:'Citations',k:'citations'}],A.bing_ai.top_cited_pages,'citations');
 $('#aisay').innerHTML=[
-'<b>The climb has levelled into a high plateau:</b> monthly impressions grew from 1,071 (Dec 25) to 22,409 (Oct 26) — a 21× rise — and clicks from 85 to 489. Sep–Nov is holding ~20–22k impressions and 360–490 clicks a month (Nov is partial, to the 23rd).',
+'<b>November broke the plateau: 29,245 impressions — a record by 30%</b> — and early December is pacing higher still (~1,480/day). Clicks held at 482 (vs 489 in Oct): the new impressions arrive at deep positions (page 2–5 terms like \'security smoke system\' and the home-security application page), so CTR dipped. These are ranking footholds to convert, not lost ground.',
 '<b>Google AI features now show the site ~184 times a day</b> — 16,904 impressions in the last 90 days (read from the GSC UI 26 Nov; was ~117/day in the May–Sep export). The homepage takes 77%, and it is desktop-led (68%). FAQs, How It Works and application pages are starting to absorb load (198–431 impressions each).',
 '<b>Bing/Copilot citations have exploded: 1,548 in the last 91 days</b> (~17/day; the 7 Sep lifetime total was 530). But the legacy us.smoke-screen.com family still takes ~116 of them — AI engines keep grounding answers in an outdated property. Redirect or refresh it.',
-'<b>Manual PDFs still leak clicks at 12-month scale:</b> S35 manual alone took 675 clicks / 13.3k impressions. Conversion to indexable HTML pages stays a top technical priority.',
+'<b>Manual PDFs still leak clicks at 12-month scale:</b> S35 manual alone took 661 clicks / 13.1k impressions. Conversion to indexable HTML pages stays a top technical priority.',
 '<b>Non-brand demand is visible but unwon:</b> \'security smoke\' family + \'security fog (generator)\' = 10k+ impressions at positions 10–24. The ten selected posts target exactly this layer.'
 ].map(x=>`<li>${x}</li>`).join('');}
 
