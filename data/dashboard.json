@@ -37,7 +37,7 @@
    "impressions": 206,
    "ctr": 0.97,
    "position": 9.1,
-   "aio": 0,
+   "aio": 26,
    "recommendation": "New · early GSC data"
   },
   {
@@ -57,7 +57,7 @@
    "impressions": 65,
    "ctr": 1.54,
    "position": 7.6,
-   "aio": 0,
+   "aio": 6,
    "recommendation": "New · early GSC data"
   },
   {
@@ -77,7 +77,7 @@
    "impressions": 92,
    "ctr": 1.09,
    "position": 7.0,
-   "aio": 1,
+   "aio": 2,
    "recommendation": "New · early GSC data"
   },
   {
@@ -97,7 +97,7 @@
    "impressions": 557,
    "ctr": 0.72,
    "position": 34.1,
-   "aio": 40,
+   "aio": 61,
    "recommendation": "New · early GSC data"
   },
   {
@@ -157,7 +157,7 @@
    "impressions": 29,
    "ctr": 3.45,
    "position": 5.4,
-   "aio": 12,
+   "aio": 1,
    "recommendation": "Keep · PR amplify"
   },
   {
@@ -177,7 +177,7 @@
    "impressions": 728,
    "ctr": 1.1,
    "position": 31.5,
-   "aio": 109,
+   "aio": 86,
    "recommendation": "Keep · add internal links"
   },
   {
@@ -197,7 +197,7 @@
    "impressions": 298,
    "ctr": 0.67,
    "position": 12.6,
-   "aio": 99,
+   "aio": 14,
    "recommendation": "Keep · link to Oct home guide"
   },
   {
@@ -237,7 +237,7 @@
    "impressions": 26,
    "ctr": 3.85,
    "position": 11.8,
-   "aio": 10,
+   "aio": 4,
    "recommendation": "Keep"
   },
   {
@@ -257,7 +257,7 @@
    "impressions": 12,
    "ctr": 0.0,
    "position": 12.2,
-   "aio": 2,
+   "aio": 0,
    "recommendation": "Keep"
   },
   {
@@ -297,7 +297,7 @@
    "impressions": 86,
    "ctr": 2.33,
    "position": 10.1,
-   "aio": 7,
+   "aio": 8,
    "recommendation": "Keep"
   },
   {
@@ -317,7 +317,7 @@
    "impressions": 5842,
    "ctr": 1.47,
    "position": 18.5,
-   "aio": 961,
+   "aio": 928,
    "recommendation": "DEFEND · top performer, expand with Oct guide"
   },
   {
@@ -377,7 +377,7 @@
    "impressions": 2801,
    "ctr": 1.93,
    "position": 11.4,
-   "aio": 397,
+   "aio": 393,
    "recommendation": "DEFEND · 1,761 imp — add Nov vacant-property link"
   },
   {
@@ -397,7 +397,7 @@
    "impressions": 1317,
    "ctr": 0.76,
    "position": 16.9,
-   "aio": 166,
+   "aio": 157,
    "recommendation": "REFRESH · 1,170 imp / 10 clicks, pos 13.5"
   },
   {
@@ -417,7 +417,7 @@
    "impressions": 26,
    "ctr": 0.0,
    "position": 4.5,
-   "aio": 1,
+   "aio": 0,
    "recommendation": "REFRESH · Dec EN 50131-8 pillar"
   },
   {
@@ -457,7 +457,7 @@
    "impressions": 48,
    "ctr": 0.0,
    "position": 7.4,
-   "aio": 1,
+   "aio": 2,
    "recommendation": "Keep · feeds Sept generator guide"
   },
   {
@@ -477,7 +477,7 @@
    "impressions": 239,
    "ctr": 0.42,
    "position": 8.2,
-   "aio": 34,
+   "aio": 36,
    "recommendation": "Keep · series stalled at E01"
   },
   {
@@ -497,7 +497,7 @@
    "impressions": 118,
    "ctr": 1.69,
    "position": 10.4,
-   "aio": 9,
+   "aio": 12,
    "recommendation": "REFRESH → Sept 'Will an Alarm Deter a Burglar?'"
   },
   {
@@ -677,7 +677,7 @@
    "impressions": 268,
    "ctr": 0.75,
    "position": 8.5,
-   "aio": 49,
+   "aio": 42,
    "recommendation": "Keep · 209 imp"
   },
   {
@@ -817,7 +817,7 @@
    "impressions": 367,
    "ctr": 1.63,
    "position": 6.6,
-   "aio": 56,
+   "aio": 82,
    "recommendation": "Keep (off-topic)"
   },
   {
@@ -857,7 +857,7 @@
    "impressions": 284,
    "ctr": 1.76,
    "position": 7.4,
-   "aio": 48,
+   "aio": 54,
    "recommendation": "Keep (off-topic)"
   },
   {
@@ -2133,118 +2133,109 @@
   },
   "ai": {
    "gsc_ai": {
-    "note": "GSC 'Performance on Search – Generative AI features' — impressions where smoke-screen.com appeared in AI features (AI Overviews / AI Mode). Read from the GSC UI on 26 Nov 2026 (not available via API). Prior reading: 13,020 impressions over 18 May–5 Sep (~117/day).",
-    "window": "2026-08-25 to 2026-11-24",
-    "impressions": 16904,
-    "daily_avg": 184,
-    "desktop_share_pct": 68.4,
+    "note": "GSC 'Performance on Search – Generative AI features' — appearances in AI Overviews / AI Mode. UI read 11 Dec 2026, 3-month view (not available via API). The report now includes CLICKS from AI features. Prior readings: 13,020 impressions 18 May–5 Sep; 16,904 impressions 25 Aug–24 Nov.",
+    "window": "3 months to 9 Dec 2026 (UI read 11 Dec)",
+    "impressions": 19200,
+    "clicks": 304,
+    "ctr_pct": 1.6,
+    "daily_avg": 210,
     "top_pages": [
      {
       "p": "/ (homepage)",
-      "impressions": 12966
+      "impressions": 15033,
+      "clicks": 154
      },
      {
       "p": "/smoke-screen-ajax-ready-security-fog/",
-      "impressions": 961
+      "impressions": 928,
+      "clicks": 38
      },
      {
       "p": "Sentinel S35 manual (PDF)",
-      "impressions": 561
+      "impressions": 596,
+      "clicks": 32
      },
      {
       "p": "/how-it-works/",
-      "impressions": 431
+      "impressions": 463,
+      "clicks": 4
      },
      {
       "p": "/battery-powered-security-fog-sentinel-go/",
-      "impressions": 397
+      "impressions": 393,
+      "clicks": 18
      },
      {
       "p": "Interface manual (PDF)",
-      "impressions": 274
+      "impressions": 287,
+      "clicks": 14
      },
      {
       "p": "/concept-smoke-screen-and-concept-smoke-systems/",
-      "impressions": 231
+      "impressions": 281,
+      "clicks": 3
      },
      {
-      "p": "/applications/retail-security/",
-      "impressions": 216
-     },
-     {
-      "p": "/applications/warehouse-security/",
-      "impressions": 200
+      "p": "/applications/home-security-fog-system/",
+      "impressions": 209,
+      "clicks": 4
      },
      {
       "p": "/faqs/",
-      "impressions": 198
-     }
-    ],
-    "countries": [
-     {
-      "c": "United Kingdom",
-      "impressions": 8371
+      "impressions": 185,
+      "clicks": 3
      },
      {
-      "c": "United States",
-      "impressions": 3382
-     },
-     {
-      "c": "Canada",
-      "impressions": 693
-     },
-     {
-      "c": "Brazil",
-      "impressions": 362
-     },
-     {
-      "c": "India",
-      "impressions": 310
-     },
-     {
-      "c": "Nigeria",
-      "impressions": 270
+      "p": "/applications/warehouse-security/",
+      "impressions": 177,
+      "clicks": 4
      }
     ]
    },
    "bing_ai": {
-    "note": "Bing Webmaster Tools AI Performance (Microsoft Copilots and Partners citations), read from the BWT UI on 27 Nov 2026. Prior reading: 530 citations total as of the 7 Sep 2026 export.",
-    "window": "2026-08-27 to 2026-11-25",
-    "total_citations": 1548,
+    "note": "Bing Webmaster Tools AI Performance (Microsoft Copilots and Partners citations), UI read 11 Dec 2026. Prior readings: 530 lifetime at 7 Sep export; 1,548 over 27 Aug–25 Nov.",
+    "window": "2026-09-11 to 2026-12-09",
+    "total_citations": 1880,
     "grounding_queries": [
      {
       "q": "smoke screen",
-      "intent": "Informational"
+      "intent": "Informational",
+      "citations": 478
      },
      {
       "q": "concept smoke screen",
-      "intent": "Informational"
+      "intent": "Informational",
+      "citations": 268
+     },
+     {
+      "q": "smoke screen ai",
+      "intent": "Informational",
+      "citations": 27
      },
      {
       "q": "security fogging system",
-      "intent": "Informational"
+      "intent": "Informational",
+      "citations": 14
      },
      {
       "q": "smoke cloak system",
-      "intent": "Informational"
+      "intent": "Informational",
+      "citations": 7
      },
      {
       "q": "concept smoke",
-      "intent": "Informational"
-     },
-     {
-      "q": "fog security system",
-      "intent": "Informational"
+      "intent": "Informational",
+      "citations": 5
      }
     ],
     "top_cited_pages": [
      {
       "p": "smoke-screen.com/ (homepage)",
-      "citations": 1200
+      "citations": 1500
      },
      {
       "p": "us.smoke-screen.com/ (legacy US site)",
-      "citations": 82
+      "citations": 88
      },
      {
       "p": "/fight-back-against-retail-crime/",
@@ -2256,40 +2247,40 @@
      },
      {
       "p": "/applications/atm-cash-handling-security/",
-      "citations": 24
+      "citations": 23
      },
      {
       "p": "Sentinel S35 manual (PDF)",
       "citations": 22
      },
      {
-      "p": "/is-security-fog-the-ultimate-anti-terrorism-tool… (Martyn's Law post)",
+      "p": "/pokemon-card-theft-uk-trading-card-shop-security/",
       "citations": 22
      },
      {
-      "p": "/pokemon-card-theft-uk-trading-card-shop-security/",
-      "citations": 21
+      "p": "/is-security-fog-the-ultimate-anti-terrorism-tool… (Martyn's Law post)",
+      "citations": 20
      },
      {
       "p": "/security-smoke-vs-security-fog-whats-the-real-difference",
       "citations": 16
      },
      {
-      "p": "/faqs/",
+      "p": "us.smoke-screen.com/about/concept-smoke-screen (legacy)",
       "citations": 13
      },
      {
-      "p": "us.smoke-screen.com/about/concept-smoke-screen (legacy)",
-      "citations": 13
+      "p": "/remote-monitoring/",
+      "citations": 12
      },
      {
       "p": "Rapid Deploy datasheet (PDF)",
       "citations": 12
      }
     ],
-    "legacy_us_citations": 116
+    "legacy_us_citations": 122
    },
-   "as_of": "2026-11-27"
+   "as_of": "2026-12-11"
   },
   "blog_archive_scraped": "2026-12-11"
  }
