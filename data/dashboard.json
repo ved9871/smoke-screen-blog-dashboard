@@ -1643,7 +1643,8 @@
    "link": "/how-to-buy/",
    "mode": "Trial",
    "external_id": "2026-12-questions-before-buying-secu-01",
-   "category": "Smoke Screen products"
+   "category": "Smoke Screen products",
+   "draft_status": "Drafted 12 Dec — Google Doc with Scott for review"
   },
   {
    "status": "Planned",
@@ -1666,7 +1667,8 @@
    "link": "/a-quick-guide-to-security-fog-standards/",
    "mode": "Direct",
    "external_id": "2026-12-en50131-8-security-fog-certi-02",
-   "category": "Security advice · Smoke Screen technology"
+   "category": "Security advice · Smoke Screen technology",
+   "draft_status": "Drafted 12 Dec — Google Doc with Scott for review (recommend refresh in place at /a-quick-guide-to-security-fog-standards/)"
   },
   {
    "status": "Planned",
@@ -1689,7 +1691,8 @@
    "link": "/products/",
    "mode": "Direct",
    "external_id": "2026-12-security-fog-buyers-guide-20-03",
-   "category": "Security advice · Smoke Screen technology"
+   "category": "Security advice · Smoke Screen technology",
+   "draft_status": "Drafted 12 Dec — Google Doc with Scott for review"
   },
   {
    "status": "Planned",
