@@ -1667,10 +1667,10 @@
    "draft_status": "Drafted 12 Dec — Google Doc with Scott for review"
   },
   {
-   "status": "Planned",
+   "status": "Selected · In progress",
    "month": "Dec 2026",
    "week": 1,
-   "slug": "/en50131-8-security-fog-certification/",
+   "slug": "/en-50131-8-security-fog-certification/",
    "title": "EN 50131-8 Explained: The Complete Guide to Security Fog Certification",
    "keyword": "en50131-8",
    "volume": 70,
@@ -1688,7 +1688,7 @@
    "mode": "Direct",
    "external_id": "2026-12-en50131-8-security-fog-certi-02",
    "category": "Security advice · Smoke Screen technology",
-   "draft_status": "Drafted 12 Dec — Google Doc with Scott for review (recommend refresh in place at /a-quick-guide-to-security-fog-standards/)"
+   "draft_status": "Scheduled — publishes Sat 19 Dec 2026, 08:00 UK (WP post 3230, author Jack Cunnington). Old /a-quick-guide-to-security-fog-standards/ still live — redirect decision pending."
   },
   {
    "status": "Planned",
