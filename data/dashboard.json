@@ -2,6 +2,26 @@
  "current": [
   {
    "status": "Live",
+   "slug": "/onshore-wind-turbine-security/",
+   "url": "https://www.smoke-screen.com/onshore-wind-turbine-security/",
+   "title": "Onshore wind turbine security: How security fog buys time to respond",
+   "date": "2026-12-16",
+   "author": "Matt Gilmartin",
+   "category": "Security advice · Smoke Screen products · Smoke Screen technology",
+   "industry": "Energy / Renewables",
+   "product": "Sentinel S100 / Sentience",
+   "cluster": "Remote monitoring",
+   "funnel": "MOFU",
+   "keyword": "wind turbine security",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0.0,
+   "position": 0.0,
+   "aio": 0,
+   "recommendation": "New · published 16 Dec · first wind/energy post · Scott to share"
+  },
+  {
+   "status": "Live",
    "slug": "/security-vendor-of-the-year-2026-highly-commended/",
    "url": "https://www.smoke-screen.com/security-vendor-of-the-year-2026-highly-commended/",
    "title": "Highly Commended: Security Vendor of the Year 2026",
@@ -2285,6 +2305,6 @@
    },
    "as_of": "2026-12-11"
   },
-  "blog_archive_scraped": "2026-12-11"
+  "blog_archive_scraped": "2026-12-16"
  }
 }
