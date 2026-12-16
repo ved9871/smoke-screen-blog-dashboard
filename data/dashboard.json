@@ -1,6 +1,26 @@
 {
  "current": [
   {
+   "status": "Scheduled",
+   "slug": "/en-50131-8-security-fog-certification/",
+   "url": "https://www.smoke-screen.com/en-50131-8-security-fog-certification/",
+   "title": "EN 50131-8 Explained: The Complete Guide to Security Fog Certification",
+   "date": "2026-12-21",
+   "author": "Jack Cunnington",
+   "category": "Regulations · Security advice · Smoke Screen technology",
+   "industry": "Cross-industry",
+   "product": "Sentinel range",
+   "cluster": "Compliance",
+   "funnel": "MOFU",
+   "keyword": "en 50131-8",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0.0,
+   "position": 0.0,
+   "aio": 0,
+   "recommendation": "Scheduled · goes live Mon 21 Dec 08:00 UK · runs alongside the 2024 standards guide"
+  },
+  {
    "status": "Live",
    "slug": "/onshore-wind-turbine-security/",
    "url": "https://www.smoke-screen.com/onshore-wind-turbine-security/",
